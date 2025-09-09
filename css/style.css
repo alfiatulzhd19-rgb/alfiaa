@@ -1,0 +1,113 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f5ff; /* background lilac soft */
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* navbar */
+.navbar {
+  background-color: #bca7f5; /* lilac soft */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.navbar .logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.navbar .user-menu {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.navbar .user-btn {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.logout-btn {
+  background-color: #9c7ae5; /* tombol ungu lebih gelap */
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #7f5fd1;
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: #8e5cd4; /* judul ungu elegan */
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #7d4cc2; /* heading ungu soft */
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c9b6f5;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #9c7ae5;
+  outline: none;
+  box-shadow: 0 0 5px rgba(156, 122, 229, 0.4);
+}
+
+button {
+  background-color: #a57bea;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: #fff9ff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.10s;
+}
+
+button:hover {
+  background-color: #8f67d4;
+}
